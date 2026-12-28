@@ -1,0 +1,10 @@
+# Week 3 dataset is too large for the repository, see its README
+Week3_News_Category_Classification/data/
+
+# Editor and Python files
+.vscode/
+.kilo/
+.ipynb_checkpoints/
+__pycache__/
+venv/
+.venv/
